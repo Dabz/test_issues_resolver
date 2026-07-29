@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profiles</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>User Profiles</h1>
+            <p>Showcase your work and info</p>
+        </header>
+
+        <div class="profile-card">
+            <div class="profile-header">
+                <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-picture" id="profilePicture">
+                <div class="profile-info">
+                    <h2 id="userName">John Doe</h2>
+                    <p class="title" id="userTitle">Software Engineer</p>
+                    <p class="location" id="userLocation">San Francisco, CA</p>
+                </div>
+            </div>
+
+            <div class="profile-content">
+                <section class="bio-section">
+                    <h3>About Me</h3>
+                    <p id="userBio">Passionate developer with 5+ years of experience building web applications. I love creating intuitive user experiences and solving complex problems.</p>
+                </section>
+
+                <section class="work-section">
+                    <h3>My Work</h3>
+                    <div class="work-grid" id="workGrid">
+                        <div class="work-item">
+                            <h4>Project Alpha</h4>
+                            <p>A web application for task management</p>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <div class="work-item">
+                            <h4>Project Beta</h4>
+                            <p>API service for real-time data processing</p>
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="skills-section">
+                    <h3>Skills</h3>
+                    <div class="skills-container" id="skillsContainer">
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">Python</span>
+                        <span class="skill">React</span>
+                        <span class="skill">Node.js</span>
+                        <span class="skill">Git</span>
+                        <span class="skill">SQL</span>
+                    </div>
+                </section>
+
+                <section class="contact-section">
+                    <h3>Contact</h3>
+                    <div class="contact-links">
+                        <a href="https://github.com/johndoe" target="_blank">GitHub</a>
+                        <a href="https://linkedin.com/in/johndoe" target="_blank">LinkedIn</a>
+                        <a href="mailto:john@example.com">Email</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <div class="edit-section">
+            <h2>Edit Profile</h2>
+            <form id="profileForm">
+                <div class="form-group">
+                    <label for="nameInput">Name:</label>
+                    <input type="text" id="nameInput" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="titleInput">Title:</label>
+                    <input type="text" id="titleInput" placeholder="Your job title">
+                </div>
+                <div class="form-group">
+                    <label for="locationInput">Location:</label>
+                    <input type="text" id="locationInput" placeholder="Your location">
+                </div>
+                <div class="form-group">
+                    <label for="bioInput">Bio:</label>
+                    <textarea id="bioInput" rows="4" placeholder="Tell us about yourself"></textarea>
+                </div>
+                <button type="submit">Update Profile</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>
