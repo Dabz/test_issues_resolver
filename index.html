@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Discovery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Content Discovery</h1>
+        </header>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                class="search-bar"
+                placeholder="Search for content..."
+                aria-label="Search content">
+            <button id="clearBtn" class="clear-btn" aria-label="Clear search">×</button>
+        </div>
+
+        <div id="resultsCount" class="results-count"></div>
+
+        <div id="contentList" class="content-list">
+            <div class="content-item" data-tags="javascript programming web">
+                <h3>Introduction to JavaScript</h3>
+                <p>Learn the basics of JavaScript programming language for web development.</p>
+            </div>
+            <div class="content-item" data-tags="python programming data">
+                <h3>Python for Data Science</h3>
+                <p>Explore Python's powerful libraries for data analysis and machine learning.</p>
+            </div>
+            <div class="content-item" data-tags="html css web design">
+                <h3>HTML & CSS Fundamentals</h3>
+                <p>Master the building blocks of web design with HTML and CSS.</p>
+            </div>
+            <div class="content-item" data-tags="react javascript framework">
+                <h3>React Framework Guide</h3>
+                <p>Build modern user interfaces with React, the popular JavaScript library.</p>
+            </div>
+            <div class="content-item" data-tags="database sql programming">
+                <h3>Database Design with SQL</h3>
+                <p>Learn how to design and query relational databases using SQL.</p>
+            </div>
+            <div class="content-item" data-tags="git version control development">
+                <h3>Version Control with Git</h3>
+                <p>Track changes and collaborate effectively using Git version control.</p>
+            </div>
+        </div>
+
+        <div id="noResults" class="no-results" style="display: none;">
+            <p>No content found matching your search.</p>
+        </div>
+    </div>
+
+    <script src="search.js"></script>
+</body>
+</html>
