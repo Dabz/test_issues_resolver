@@ -1,0 +1,48 @@
+/**
+ * Customizable Font System
+ *
+ * CSS custom properties allow users to override font styles
+ * by modifying the values in font-config.json
+ */
+
+:root {
+  /* Body font variables */
+  --font-body-family: system-ui, -apple-system, sans-serif;
+  --font-body-size: 16px;
+  --font-body-weight: 400;
+  --font-body-line-height: 1.5;
+
+  /* Heading font variables */
+  --font-heading-family: system-ui, -apple-system, sans-serif;
+  --font-heading-size: 24px;
+  --font-heading-weight: 700;
+  --font-heading-line-height: 1.2;
+
+  /* Code font variables */
+  --font-code-family: monospace;
+  --font-code-size: 14px;
+  --font-code-weight: 400;
+  --font-code-line-height: 1.6;
+}
+
+/* Apply font styles to elements */
+body {
+  font-family: var(--font-body-family);
+  font-size: var(--font-body-size);
+  font-weight: var(--font-body-weight);
+  line-height: var(--font-body-line-height);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading-family);
+  font-size: var(--font-heading-size);
+  font-weight: var(--font-heading-weight);
+  line-height: var(--font-heading-line-height);
+}
+
+code, pre {
+  font-family: var(--font-code-family);
+  font-size: var(--font-code-size);
+  font-weight: var(--font-code-weight);
+  line-height: var(--font-code-line-height);
+}
